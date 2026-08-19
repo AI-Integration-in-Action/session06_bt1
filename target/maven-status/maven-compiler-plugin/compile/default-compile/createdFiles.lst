@@ -1,0 +1,4 @@
+com\rikkeisoft\rikkeipay\dto\TransactionStatus.class
+com\rikkeisoft\rikkeipay\Main.class
+com\rikkeisoft\rikkeipay\dto\TransferRequest.class
+com\rikkeisoft\rikkeipay\dto\TransferResponse.class
